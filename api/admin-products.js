@@ -1,4 +1,4 @@
-const { request } = require("./_lib/supabase");
+const { request } = require("../lib/supabase");
 const isValid = require("./admin-auth").isValid;
 const allowedCategories = new Set(["iPhones", "Samsung", "Laptops", "Accessories"]);
 const allowedConditions = new Set(["Brand New", "UK Used"]);
