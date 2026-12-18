@@ -1,4 +1,4 @@
-const { request } = require("./_lib/supabase");
+const { request } = require("../lib/supabase");
 const WA_PHONE = "2347025980810";
 module.exports = async (req, res) => {
   res.setHeader("Cache-Control", "no-store");
