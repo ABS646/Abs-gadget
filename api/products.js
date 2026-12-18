@@ -1,7 +1,6 @@
 const { request } = require("../lib/supabase");
 module.exports = async (req, res) => {
   res.setHeader("Cache-Control", "no-store");
-  res.setHeader("Access-Control-Allow-Origin", "same-origin");
   if (req.method !== "GET") return res.status(405).json({ error: "Method not allowed" });
   try {
     const rows = await request("products?select=id,name,category,condition,storage,price,battery_health,image_url,description,in_stock,created_at&order=created_at.desc");
