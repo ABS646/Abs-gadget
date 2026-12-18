@@ -1,4 +1,4 @@
-const { request } = require("./_lib/supabase");
+const { request } = require("../lib/supabase");
 module.exports = async (req, res) => {
   res.setHeader("Cache-Control", "no-store");
   res.setHeader("Access-Control-Allow-Origin", "same-origin");
